@@ -21,3 +21,22 @@ However, the accuracy of these models decreases as the milestone increases. Ther
 
 Based on the confusion matrices, it appears that the bulk of our model's mistakes are false positives (predicted A, acutally F).
 It is possible that this is due to a small sample size or high multicollinearity (model has a hard time "learning" which variables are most valuable for prediction).
+
+
+Tasnim Raisa: 
+Comparative Analysis of Models
+
+To determine which milestone is most effective at predicting the final SE Process grade, we compared three classification models: Logistic Regression, Decision Tree, and Random Forest across T1, T3, and T5.
+We used the same 15 previously selected teamwork features for all three milestones. Each dataset was divided into 80% training data and 20% testing data, while maintaining similar proportions of A and F grades.
+After training the models, we compared their performance using accuracy, precision, recall, and macro F1 scores. Since the dataset contains more A grades than F grades, using multiple evaluation metrics helped us better understand the performance of each model.
+
+Interpretation of Results
+
+- Logistic Regression: Achieved its highest accuracy at T1 (76.9%), followed by T3 (66.7%) and T5 (60%). This shows that prediction  accuracy decreased across later milestones.
+- Decision Tree: Performed best at T1 with an accuracy of 69.2% and the highest macro F1 score among the models, indicating better balanced performance across both grade categories.
+- Random Forest: Maintained an accuracy of 66.7% at both T3 and T5. However, its low macro F1 scores suggest that it struggled to predict F grades.
+
+Conclusion
+
+Overall, T1 showed the strongest predictive performance in our analysis. Although we might expect predictions to improve as more teamwork data becomes available, our results suggest that early teamwork behavior may already provide valuable information about final project outcomes.
+However, the small sample size, unequal distribution of grades, and differences in sample sizes across milestones may have influenced these results. Therefore, we cannot definitively conclude that earlier milestones are always better predictors of final grades.
